@@ -771,13 +771,27 @@ footer {
 @media (max-width: 750px) {
   .renew-section { padding: 56px 20px; }
   .renew-section .inner { margin: 0; }
-  .capability-grid, .pricing-grid, .project-grid { grid-template-columns: 1fr; }
+  .capability-grid,
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+  .capability-card-body { padding: 12px 12px 16px; }
+  .capability-card h3 { margin-top: 12px; }
+  .capability-card h3, .project-card h3 { font-size: 16px; }
+  .project-categories { gap: 4px; }
+  .project-categories span { padding: 4px 8px; }
+  .pricing-grid { grid-template-columns: 1fr; }
   .pricing-heading { display: block; }
   .contact .contact-panel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
     width: calc(100% - 40px);
     margin: 0 20px 48px;
     padding: 32px 24px;
   }
+  .contact-details { grid-column: auto; }
+  .contact-method { padding: 0; }
 }
 @media (max-width: 480px) {
   .contact .contact-panel {
@@ -786,10 +800,9 @@ footer {
     padding-inline: 12px;
   }
   .contact-panel h2 { margin-bottom: 12px; font-size: clamp(19px, 5vw, 24px); }
-  .contact-panel .contact-text > p:last-child { font-size: 12px; }
-  .contact-method { padding: 12px 0; }
+  .contact-details { gap: 12px; }
   .contact-method-icon { width: 48px; height: 48px; font-size: 20px; }
-  .contact-method dt, .contact-method dd { font-size: clamp(12px, 3.6vw, 16px); }
+  .contact-method dt, .contact-method dd { font-size: 14px; }
 }
 
 @media screen and (max-width: 750px) {
