@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rei's Web Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/5.4.5/css/swiper.css"
+      integrity="sha512-uMIpMpgk4n6esmgdfJtATLLezuZNRb96YEgJXVeo4diHFOF/gqlgu4Y5fg+56qVYZfZYdiqnAQZlnu4j9501ZQ=="
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      id="fontawsom-css"
+      href="https://use.fontawesome.com/releases/v5.8.0/css/all.css?ver=5.8.0"
+      type="text/css"
+      media="all"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <meta
+      name="facebook-domain-verification"
+      content="13yxkoqmnnyeopvhp4yzjkw9ly0guq"
+    />
+    <!-- Meta Pixel Code -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js",
+      );
+      fbq("init", "726057212919031");
+      fbq("track", "PageView");
+    </script>
+    <noscript
+      ><img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=726057212919031&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <!-- swiper読み込み -->
+  </head>
+  <body>
+    <header id="header" class="site-header">
+      <nav class="inner site-nav" aria-label="メインメニュー">
+        <a class="site-logo" href="#top">Zero-add<span>.</span></a>
+        <div class="site-nav-links">
+          <a href="#capabilities">できること</a>
+          <a href="#projects">制作事例</a>
+          <a href="#pricing">基本料金</a>
+          <a class="site-consult" href="#contact"
+            >相談する <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </nav>
+    </header>
+    <div id="load" class="load" style="display: none">
+      <div id="load_back" class="load-back"></div>
+      <div class="load-top"><span>Your Name</span></div>
+    </div>
+    <section id="top" class="hero">
+      <h1 class="hero-title">
+        ホームページ・公式LINEなど。<br />
+        Webのお困りごとをサポートします。
+      </h1>
+    </section>
+
+    <section id="capabilities" class="renew-section capabilities">
+      <div class="inner">
+        <p class="renew-kicker">Services</p>
+        <h2>できること</h2>
+        <div class="capability-grid">
+          <article class="capability-card">
+            <img
+              class="capability-image"
+              src="./img/business-website.png"
+              width="1500"
+              height="1012"
+              alt=""
+              loading="lazy"
+            />
+            <div class="capability-card-body">
+              <span>Website</span>
+              <h3>ホームページ</h3>
+              <p>
+                会社の魅力・特徴が全面に伝わるホームページを制作します。ホームページを通して何を伝えたいかを明確にし、制作前に社長様の思いをとことんヒアリングし、適切なデザイン、言葉でホームページを仕上げていきます。
+              </p>
+            </div>
+          </article>
+          <article class="capability-card">
+            <img
+              class="capability-image"
+              src="./img/business_line.png"
+              width="1527"
+              height="1030"
+              alt=""
+              loading="lazy"
+            />
+            <div class="capability-card-body">
+              <span>LINE</span>
+              <h3>公式LINE</h3>
+              <p>
+                会社のお知らせやキャンペーン情報をお客様に直接届けるツールです。発信内容からスケジュール、リッチメニューの作成まで「LINEに関すること」は一貫して対応いたします。アカウント構築〜運用まで対応可能。
+              </p>
+            </div>
+          </article>
+          <article class="capability-card">
+            <img
+              class="capability-image"
+              src="./img/business-webdirection.png"
+              width="1600"
+              height="1079"
+              alt=""
+              loading="lazy"
+            />
+            <div class="capability-card-body">
+              <span>Web support</span>
+              <h3>Web業務代行</h3>
+              <p>
+                メール・サーバー・ドメインなどの不具合対応やGoogleマップの設定など、日々の業務で発生する「Webのお困りごと」をまるっと代行しています。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="renew-section projects">
+      <div class="inner">
+        <p class="renew-kicker">Selected works</p>
+        <h2>制作事例</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="./img/mv-okuwa_skk.png"
+              width="1600"
+              height="861"
+              alt="山並みと田園風景を背景にした大桑村商工会のトップページ"
+              loading="lazy"
+            />
+            <div class="project-categories">
+              <span>HP制作</span><span>Web業務代行</span>
+            </div>
+            <h3>長野県木曽郡大桑村商工会</h3>
+            <a
+              class="project-url"
+              href="https://www.okuwa-nagano.com/"
+              target="_blank"
+              rel="noopener"
+            >
+              https://www.okuwa-nagano.com/
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a>
+            <p>
+              大桑村の山並みをイメージした緑を基調に、村の豊かな自然と穏やかな雰囲気を表現しました。商工会の活動やお知らせを気軽に見てもらえるよう、親しみやすいサイトに仕上げました。
+            </p>
+          </article>
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="./img/mv-ikedamokuzai.png"
+              width="2762"
+              height="1276"
+              alt="木材の加工風景を映した池田木材株式会社の会社紹介動画のサムネイル"
+              loading="lazy"
+            />
+            <div class="project-categories">
+              <span>HP制作</span><span>Webサポート</span>
+            </div>
+            <h3>池田木材株式会社</h3>
+            <a
+              class="project-url"
+              href="https://www.hinoki-no1.com/"
+              target="_blank"
+              rel="noopener"
+            >
+              https://www.hinoki-no1.com/
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a>
+            <p>
+              会社の情報発信と木材製品の販売を兼ねたサイトです。木を思わせる茶色と明朝体で木曽檜の気品を表現し、納入実績の件数やお施主様とのつながりを紹介することで、全国の神社仏閣への豊富な納入実績を伝えています。
+            </p>
+          </article>
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="./img/mv-kanekodoken.png"
+              width="1400"
+              height="736"
+              alt="建設機械や作業風景を配置した金子土建株式会社のトップページ"
+              loading="lazy"
+            />
+            <div class="project-categories"><span>HP制作</span></div>
+            <h3>金子土建株式会社</h3>
+            <a
+              class="project-url"
+              href="https://www.kanekodoken.com/"
+              target="_blank"
+              rel="noopener"
+            >
+              https://www.kanekodoken.com/
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a>
+            <p>
+              落ち着いた緑を基調に、現場の仕事に向き合う堅実さと、地域に根ざした会社の親しみやすさを表現しました。初めて工事を依頼する方にも、どんな工事を相談できるかが伝わるよう、事業内容を読み取りやすく整理しています。
+            </p>
+          </article>
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="./img/mv-blooming.webp"
+              width="1600"
+              height="900"
+              alt="Bloomingの公式LINEトーク画面と、自己紹介や占星学講座の案内など6項目のリッチメニュー"
+              loading="lazy"
+            />
+            <div class="project-categories"><span>LINE構築</span></div>
+            <h3>Blooming</h3>
+            <p>
+              占星学の講座や学びのコミュニティを運営する「blooming」の公式LINEを構築しました。リッチメニューは、講師の自己紹介、占い師としての歩み、講座紹介の順に構成し、講師の人柄や考え方に触れた方が、興味を持った講座へ進めるようにしています。
+            </p>
+          </article>
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="./img/mv-koguone.png"
+              width="2219"
+              height="1470"
+              alt="工具が並ぶ現場の映像を掲載した工具ONEのトップページ"
+              loading="lazy"
+            />
+            <div class="project-categories"><span>HP制作</span></div>
+            <h3>工具ONE</h3>
+            <a
+              class="project-url"
+              href="https://www.kouguone.com/"
+              target="_blank"
+              rel="noopener"
+            >
+              https://www.kouguone.com/
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a>
+            <p>
+              工具や計測器の管理が行き届かない状況を、製造現場の臨場感とともに描きました。現場監督が自分の職場に重ねて読めるよう、日々の課題から、DXで工具の管理が変わるイメージへとつなげています。
+            </p>
+          </article>
+          <article class="project-card">
+            <img
+              class="project-image"
+              src="./img/mv_ayumi.png"
+              width="2732"
+              height="1286"
+              alt="介護事業所あゆみのトップページ"
+              loading="lazy"
+            />
+            <div class="project-categories"><span>HP制作</span></div>
+            <h3>介護事業所あゆみ</h3>
+            <a
+              class="project-url"
+              href="https://ayumi-ote.old-inc.com/"
+              target="_blank"
+              rel="noopener"
+            >
+              https://ayumi-ote.old-inc.com/
+              <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+            </a>
+            <p>
+              やわらかな緑と淡いピンクで、利用者一人ひとりに寄り添う姿勢を表現しました。おやつの時間や食事スペースの写真を丸く切り取り、ご本人やご家族が施設での日常を思い描き、安心して相談できるように仕上げました。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="pricing" class="renew-section pricing">
+      <div class="inner">
+        <p class="renew-kicker">Pricing</p>
+        <div class="pricing-heading">
+          <h2>基本料金</h2>
+          <p>ご希望の内容を伺って、お見積もりします。</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <h3>ホームページ</h3>
+            <dl>
+              <div>
+                <dt>制作</dt>
+                <dd>要相談</dd>
+              </div>
+              <div>
+                <dt>運用</dt>
+                <dd>月30,000円〜</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="pricing-card">
+            <h3>公式LINE</h3>
+            <dl>
+              <div>
+                <dt>構築</dt>
+                <dd>150,000円〜</dd>
+              </div>
+              <div>
+                <dt>運用</dt>
+                <dd>月30,000円〜</dd>
+              </div>
+            </dl>
+          </article>
+          <article class="pricing-card">
+            <h3>Web業務代行</h3>
+            <dl>
+              <div>
+                <dt>月額</dt>
+                <dd>月30,000円〜</dd>
+              </div>
+              <div>
+                <dt>業務内容</dt>
+                <dd>
+                  <button
+                    class="pricing-details-trigger"
+                    type="button"
+                    aria-haspopup="dialog"
+                    aria-controls="web-work-dialog"
+                  >
+                    こちらをご覧ください
+                  </button>
+                </dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+    <dialog
+      id="web-work-dialog"
+      class="work-details-dialog"
+      aria-labelledby="web-work-title"
+    >
+      <div class="work-details-header">
+        <h2 id="web-work-title">Web業務代行の業務内容</h2>
+        <form method="dialog">
+          <button class="work-details-close" type="submit" autofocus>
+            閉じる
+          </button>
+        </form>
+      </div>
+      <div class="work-details-content">
+        <div class="work-details-columns" aria-hidden="true">
+          <span>業務</span>
+          <span>よくある依頼</span>
+        </div>
+        <dl class="work-details-list">
+          <div>
+            <dt>メール設定</dt>
+            <dd>
+              会社のメールアドレスを作りたい。新しいPCやスマホで受信できるようにしたい。
+            </dd>
+          </div>
+          <div>
+            <dt>サーバー・ドメイン管理</dt>
+            <dd>
+              更新期限を管理してほしい。サイトが急に表示されなくなったので原因を調べてほしい。
+            </dd>
+          </div>
+          <div>
+            <dt>Googleマップの店舗情報管理</dt>
+            <dd>営業時間や写真を更新したい。年末年始の営業日を反映したい。</dd>
+          </div>
+          <div>
+            <dt>問い合わせフォームの管理</dt>
+            <dd>フォームの通知が届かない。送信先や入力項目を変えたい。</dd>
+          </div>
+          <div>
+            <dt>WordPressの保守</dt>
+            <dd>プラグインの更新やバックアップを任せたい。</dd>
+          </div>
+        </dl>
+      </div>
+    </dialog>
+    <section id="contact" class="contact">
+      <div class="inner contact-panel">
+        <img
+          class="contact-panel-image"
+          src="./img/cta_back_1.png"
+          width="1500"
+          height="750"
+          alt=""
+          loading="lazy"
+        />
+        <div class="contact-text">
+          <p class="renew-kicker">Contact</p>
+          <h2>連絡先</h2>
+          <p>気になるページのURLや、画面の写真だけでも大丈夫です。</p>
+        </div>
+        <dl class="contact-details">
+          <div class="contact-method">
+            <dt>
+              <span class="contact-method-icon" aria-hidden="true">
+                <i class="far fa-envelope"></i>
+              </span>
+              メールで問い合わせ
+            </dt>
+            <dd>
+              <a href="mailto:contact@zero-add.jp">contact@zero-add.jp</a>
+            </dd>
+          </div>
+          <div class="contact-method">
+            <dt>
+              <span class="contact-method-icon" aria-hidden="true">
+                <i class="fas fa-phone"></i>
+              </span>
+              電話で問い合わせ
+            </dt>
+            <dd><a href="tel:09077039406">090-7703-9406</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+    <footer>
+      <!-- <div class="sns-container">
+        <ul
+          id="menu-%e3%83%95%e3%83%83%e3%82%bf%e3%83%bc%e3%83%a1%e3%83%8b%e3%83%a5%e3%83%bc"
+          class="sns-container-list"
+        >
+          <li
+            id="menu-item-224"
+            class="menu-item menu-item-type-custom menu-item-object-custom menu-item-224"
+          >
+            <a
+              href="#"
+              target="_brank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-twitter fa-2x"></i>
+            </a>
+          </li>
+          <li
+            id="menu-item-224"
+            class="menu-item menu-item-type-custom menu-item-object-custom menu-item-224"
+          >
+            <a
+              href="#"
+              target="_brank"
+              rel="noopener noreferrer"
+            >
+            <i class="fab fa-tiktok"></i>
+            </a>
+          </li>
+          <li
+            id="menu-item-225"
+            class="menu-item menu-item-type-custom menu-item-object-custom menu-item-225"
+          >
+            <a
+              href="#"
+              target="_brank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-github fa-2x"></i>
+            </a>
+          </li>
+        </ul>
+      </div> -->
+      <p class="copy-right">&copy; 2026 Zero-add</p>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+    <script type="text/javascript" src="./app.js"></script>
+  </body>
+</html>
